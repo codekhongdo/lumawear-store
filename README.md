@@ -24,7 +24,8 @@ Website thương mại điện tử thời trang **LumaWear Store** (React + Vit
 npm install
 npm run dev
 ```
-
+## Link demo
+https://codekhongdo.github.io/lumawear-store/
 Build production (tương thích sẵn GitHub Pages qua `.github/workflows/deploy.yml`):
 
 ```bash
